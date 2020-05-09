@@ -9,3 +9,4 @@ The code is very sensitive and the CSV files need to be prepared just right so i
 * if using pgAdmin, no need to include the oid column or XYZ_id_integer that are just sequential order from previous in your CSV files 
 * organize your CSV files as Bruce/Laurel has done 
 * When naming your CSV files or folders, do not use spaces. You can use an underscore _ or no spaces at all 
+* Physical.csv: no decimal allowed in wind_beaufort and wind_direction columns.
