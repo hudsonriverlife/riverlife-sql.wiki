@@ -10,3 +10,5 @@ The code is very sensitive and the CSV files need to be prepared just right so i
 * organize your CSV files as Bruce/Laurel has done 
 * When naming your CSV files or folders, do not use spaces. You can use an underscore _ or no spaces at all 
 * Physical.csv: no decimal allowed in wind_beaufort and wind_direction columns.
+* Chemistry.csv: no text value in the columns of 'Nitrates ppm', 'Phosphates ppm', 'Alkalinity ppm'. It has to be decimal or leave it empty.
+                 no symbols '>' or '<' in column pH, 'Nitrates ppm', 'Phosphates ppm', 'Alkalinity ppm'.
