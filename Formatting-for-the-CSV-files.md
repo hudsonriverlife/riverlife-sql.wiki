@@ -2,7 +2,7 @@ Welcome to the riverlife-sql wiki!
 
 **Formatting for the CSV files: **
 The code is very sensitive and the CSV files need to be prepared just right so it can be read. Here is a list of rules for your CSV files: 
-* The "Name" Column cannot have: commas, parenthesis, straight line | , rounded brackets {}, or square brackets [] 
+* The "Name" Column cannot have: commas, parenthesis, straight line | , rounded brackets {}, or square brackets [], or (). 
 * Columns that are dedicated to numbers only (data, methods, etc.) cannot have any symbols (> < =) or letters 
 * For the text fields, no single quote ' and no comma ',' are allowed.
 * If the field is time and you don't know the time, don't put 'NR' but null instead.
